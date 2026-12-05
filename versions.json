@@ -1,5 +1,17 @@
 [
   {
+    "version": "v0.0.3-alpha",
+    "date": "2026-12-05",
+    "title": "More Machines, More Control",
+    "notes": [
+      "New TWINBIT chip synth, HIVE stereo supersaw, Drum Chip, FM, Phase, Wave and Drum X.",
+      "Twelve-lane mixer with mute and three-band EQ, four effect returns and sequential effect inserts.",
+      "New Canvas Wormhole visual; improved instrument panels and shared drum-note layout.",
+      "Reduced redundant modulation and effects processing, improved Opal scope and per-model preset organisation.",
+      "New save formats cannot be read by older builds. Back up projects and preserve your data folder; H700 acceptance testing remains pending."
+    ]
+  },
+  {
     "version": "v0.0.2-alpha",
     "date": "2026-11-16",
     "title": "The Syntax ’26 Performance Pass",
