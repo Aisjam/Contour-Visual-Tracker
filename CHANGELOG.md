@@ -2,6 +2,100 @@
 
 Public releases are listed newest first. Contour is still in early development, and features, interfaces and file formats may change.
 
+## [v0.0.3-alpha] — 5 December 2026
+
+**Contour v0.0.3-alpha — More Machines, More Control**
+
+**Release:** 0.0.3-alpha  
+**Status:** Early Development / Experimental
+
+Since the Syntax ’26 performance pass, the instrument collection has expanded
+with new drum machines and two synths, alongside a track mixer, insert effects
+and a new visual effect.
+
+Reducing idle CPU work remains a priority. Several synths no longer process
+unused modulation routes, and Opal's scope holds its image when playback stops.
+Handheld performance still needs further testing.
+
+### Added
+
+- **TWINBIT:** two chip-wave oscillators, noise, ring mixing, shape LFO and a
+  handheld-inspired 32-column waveform preview.
+- **HIVE:** seven-oscillator stereo supersaw with saw/square/pulse shaping,
+  detune, width, filter and amplitude envelopes, factory presets and a dedicated panel.
+- **Drum Chip, FM, Phase and Wave:** four digital percussion engines, each with
+  sixteen kit controls and dedicated artwork.
+- **Drum X:** eight banks of eight user samples, eight simultaneous hits,
+  individual tuning and decay, filter and sampler colour controls.
+- **Track mixer:** twelve lane faders with mute and three-band EQ, four effect
+  return faders, and persistent master gain and limiter controls. Each lane
+  adjusts its sample and synth audio together.
+- **Effect inserts:** sequential processing of the combined mix through existing
+  effects slots with wet/dry controls and visible routing, alongside send effects.
+- **Canvas Wormhole:** a textured vortex with a rounded opening, deep shaft and
+  seven controls for shape, motion and lighting.
+
+### Changed
+
+- **Instrument panels:** improved Opal and FRACTURE controls; dedicated layouts
+  and controller navigation for Tone, Chip, FM, Phase, Wave, HIVE and Drum X;
+  coloured activity pads for numbered drum machines.
+- **Opal scope:** aligned DSP preview using a stable carrier reference, animated
+  during playback and cached while stopped or paused. It is a preview, not live
+  output telemetry.
+- **Shared drum-note layout:** common kick, snare, clap, tom, hat and cymbal
+  positions for new kits, with model-specific percussion slots. Existing presets
+  retain their mappings; older model IDs are translated on load.
+- **Synth modulation:** removed redundant generic generators and routes from
+  BUZZ, PZAR and Drum Nine; FRACTURE uses dedicated envelopes and LFOs;
+  POLYBRAIDS retains internal motion. INST modulation remains available.
+- **Lighter effects:** Tape skips unnecessary saturation and zero-depth sine
+  calculations and shares stereo delay addressing. Reverb uses a smaller
+  network and less buffer memory, with a deliberately different tail.
+- **Preset organisation:** per-model folders under `data/Presets/Synths`;
+  missing files migrate without overwriting existing library files.
+
+### Fixed
+
+- FRACTURE's LP LFO now targets the low-pass cutoff.
+- Opal's controls match its fixed internal configuration; obsolete controls
+  have been removed.
+- Drum X pad highlighting follows reassigned notes and the selected bank.
+
+### Compatibility and known limits
+
+**Back up your projects and preserve your existing `data` folder before updating.**
+
+New project/live saves use CTP/CTL v76, synth presets use CTS v18, and Wormhole
+uses VIS body v9. Older builds cannot read these new versions.
+
+Some sounds intentionally change: Opal uses its fixed Extended configuration,
+legacy modulation routes in BUZZ, PZAR, Drum Nine and FRACTURE no longer drive
+their former routing, Reverb has a less dense tail, and Drum FM's Hat Colour
+adds feedback. Retain older renders if those exact sounds matter.
+
+The Creative.Project.v1 publication format cannot represent every new
+instrument, mixer setting or insert route. Project saving and publishing
+remain separate operations.
+
+This is still an alpha. Final H700 sound, controls and performance need
+on-device testing; no blanket CPU reduction or guaranteed track count is
+claimed. The wider persistence test suite has a previously recorded navigation
+assertion failure. This summary follows the published release notes rather than
+an exhaustive comparison of application source.
+
+Please report bugs and suggestions through [GitHub Issues](https://github.com/Aisjam/Contour-Visual-Tracker/issues).
+
+**CONT ❤️ OUR**
+
+— Aisjam
+
+### Downloads
+
+[View v0.0.3-alpha release and downloads](https://github.com/Aisjam/Contour-Visual-Tracker/releases/tag/v0.0.3-alpha)
+
+---
+
 ## [v0.0.2-alpha] — 16 November 2026
 
 **Contour v0.0.2-alpha — The Syntax ’26 Performance Pass**
